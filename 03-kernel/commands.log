@@ -1,0 +1,11 @@
+1 	Output of uname -a from the running board
+    root@rpi4:~# uname -r
+6.18.70-v8-Htein_Lin+
+
+2 	Output of cat /proc/version
+    root@rpi4:~# cat /proc/version
+Linux version 6.18.70-v8-Htein_Lin+ (hteinlin@ubuntu) (aarch64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #1 SMP PREEMPT Mon Dec 28 16:26:02 PST 2026
+
+3 	Output of cat /proc/cmdline
+    root@rpi4:~# cat /proc/cmdline
+console=ttyAMA0,115200 earlycon=pl011,0xfe201000 root=/dev/mmcblk0p2 rootfstype=ext4 rootwait rw
